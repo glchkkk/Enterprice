@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="a6329bc26e404164aaf2960b4c8603f4" Name="Diagram1">
+        <EntityTypeShape EntityType="EnterpriceModel.BillOfMaterials" Width="1.5" PointX="3" PointY="5" IsExpanded="true" />
+        <EntityTypeShape EntityType="EnterpriceModel.Employee" Width="1.5" PointX="3" PointY="12.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="EnterpriceModel.Equipment" Width="1.5" PointX="3" PointY="15.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="EnterpriceModel.Material" Width="1.5" PointX="0.75" PointY="3" IsExpanded="true" />
+        <EntityTypeShape EntityType="EnterpriceModel.OrderAssignment" Width="1.5" PointX="5.25" PointY="8.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="EnterpriceModel.Product" Width="1.5" PointX="0.75" PointY="6" IsExpanded="true" />
+        <EntityTypeShape EntityType="EnterpriceModel.ProductionOrder" Width="1.5" PointX="3" PointY="8.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="EnterpriceModel.Purchase" Width="1.5" PointX="3" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="EnterpriceModel.Supplier" Width="1.5" PointX="0.75" PointY="12.625" IsExpanded="true" />
+        <AssociationConnector Association="EnterpriceModel.FK__BillOfMat__Mater__48CFD27E" ManuallyRouted="false" />
+        <AssociationConnector Association="EnterpriceModel.FK__BillOfMat__Produ__47DBAE45" ManuallyRouted="false" />
+        <AssociationConnector Association="EnterpriceModel.FK__OrderAssi__Emplo__571DF1D5" ManuallyRouted="false" />
+        <AssociationConnector Association="EnterpriceModel.FK__OrderAssi__Equip__5812160E" ManuallyRouted="false" />
+        <AssociationConnector Association="EnterpriceModel.FK__Purchase__Materi__4D94879B" ManuallyRouted="false" />
+        <AssociationConnector Association="EnterpriceModel.FK__OrderAssi__Order__5629CD9C" ManuallyRouted="false" />
+        <AssociationConnector Association="EnterpriceModel.FK__Productio__Produ__534D60F1" ManuallyRouted="false" />
+        <AssociationConnector Association="EnterpriceModel.FK__Purchase__Suppli__4E88ABD4" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
